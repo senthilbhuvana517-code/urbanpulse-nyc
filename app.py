@@ -5,7 +5,7 @@ st.title('UrbanPulse NYC - 311 Service Requests')
 st.write("Interactive overview of cleaned NYC 311 service request data.")
 @st.cache_data
 def load_data():
-    return pd.read_csv("cleaned_NYC_311.csv")
+    return pd.read_csv("cleaned_nyc_311.csv")
 df = load_data()
 if "agency" in df.columns:
     agencies = ["All"] + sorted(df["agency"].unique().tolist())
