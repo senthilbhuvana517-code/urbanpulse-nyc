@@ -18,7 +18,7 @@ if "borough" in df.columns:
 if selected_borough != "All":
   df = df[df["borough"] == selected_borough]
 col1, col2, col3 =st.columns(3)
-col1.metric("Totsal Complaints", f"{len(df):,}") 
+col1.metric("Total Complaints", f"{len(df):,}") 
 if "complaint_type" in df.columns:
     col2.metric("Unique Complaint Types", df["complaint_type"].nunique())
 if "agency" in df.columns:
